@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<path d="M512 404.062C286.621 404.063 103.906 452.389 103.906 512C103.906 571.611 286.621 619.938 512 619.938C737.379 619.938 920.094 571.611 920.094 512C920.094 452.389 737.379 404.062 512 404.062ZM512.312 489.5C683.491 489.5 822.25 508.219 822.25 531.312C822.25 554.406 683.491 573.125 512.312 573.125C341.134 573.125 202.375 554.406 202.375 531.312C202.375 508.219 341.134 489.5 512.312 489.5Z" id="Fill"/>
+</defs>
+<g id="Ebene-2" vectornator:layerName="Ebene 2">
+<use fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" xlink:href="#Fill"/>
+<clipPath clip-rule="nonzero" id="ClipPath">
+<use xlink:href="#Fill"/>
+</clipPath>
+<g clip-path="url(#ClipPath)">
+<path d="M201.748 530.704C201.802 515.065 341.166 526.951 512.312 526.951C683.459 526.951 821.741 510.075 822.2 531.001C823.048 569.7 683.459 590.676 512.312 590.676C341.166 590.676 201.586 578.152 201.748 530.704Z" fill="#cc9a34" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+</g>
+</g>
+</svg>

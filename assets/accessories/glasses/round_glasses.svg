@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Ebene-1" vectornator:layerName="Ebene 1" visibility="hidden">
+<path d="M151.938 365.672C114.998 365.672 85.0313 395.639 85.0312 432.578L85.0312 512.016C85.0313 592.828 166.7 658.328 267.438 658.328C368.175 658.328 449.844 592.828 449.844 512.016L449.844 466.328C466.793 460.349 486.98 449.359 515.281 449.359C542.349 449.359 559.837 459.493 574.188 465.609L574.188 512.016C574.188 592.828 655.857 658.328 756.594 658.328C857.331 658.328 938.969 592.828 938.969 512.016L938.969 432.578C938.969 395.639 909.033 365.672 872.094 365.672L756.594 365.672L641.062 365.672C610.983 365.672 585.572 385.568 577.156 412.891C562.219 406.476 544.294 404.109 515.281 404.109C485.388 404.109 464.556 406.614 447.031 413.484C438.801 385.861 413.231 365.672 382.938 365.672L267.438 365.672L151.938 365.672Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Kurve 1"/>
+</g>
+<g id="Ebene-2" vectornator:layerName="Ebene 2">
+<path d="M91.0069 470.891C91.0069 376.176 167.788 299.394 262.503 299.394C357.218 299.394 434 376.176 434 470.891C434 565.605 357.218 642.387 262.503 642.387C167.788 642.387 91.0069 565.605 91.0069 470.891Z" fill="#ffffff" fill-opacity="0.321231" fill-rule="nonzero" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="30" vectornator:layerName="Oval 1"/>
+<path d="M588.976 470.891C588.976 376.176 665.757 299.394 760.472 299.394C855.187 299.394 931.969 376.176 931.969 470.891C931.969 565.605 855.187 642.387 760.472 642.387C665.757 642.387 588.976 565.605 588.976 470.891Z" fill="#ffffff" fill-opacity="0.321231" fill-rule="nonzero" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="30" vectornator:layerName="Oval 2"/>
+<path d="M434 430.196C434 430.196 473.249 391.759 512 391.759C550.751 391.759 589.005 430.196 589.005 430.196" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="30" vectornator:layerName="Linie 1"/>
+</g>
+</svg>

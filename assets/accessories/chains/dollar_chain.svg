@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Ebene-1" vectornator:layerName="Ebene 1">
+<path d="M168.801 661.377C168.801 661.377 351.05 829.794 523.377 829.794C695.704 829.794 858.109 661.377 858.109 661.377" fill="none" opacity="1" stroke="#cc9a34" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" vectornator:layerName="Linie 1"/>
+<path d="M506.517 813.071C479.346 813.071 457.33 835.118 457.33 862.289L457.33 927.727L549.205 927.727L549.205 953.039L549.017 953.039C549.06 953.586 549.205 954.108 549.205 954.664C549.205 967.511 537.623 977.914 523.33 977.914C509.037 977.914 497.455 967.511 497.455 954.664C497.455 954.108 497.6 953.586 497.642 953.039L457.33 953.039L457.33 959.758C457.33 986.93 479.346 1008.98 506.517 1008.98L540.205 1008.98C567.376 1008.98 589.424 986.93 589.424 959.758L589.424 890.758L496.674 890.758L496.674 865.446L496.861 865.446C496.82 864.909 496.674 864.398 496.674 863.852C496.674 851.006 508.256 840.571 522.549 840.571C536.842 840.571 548.424 851.006 548.424 863.852C548.424 864.398 548.277 864.909 548.236 865.446L589.424 865.446L589.424 862.289C589.424 835.118 567.376 813.071 540.205 813.071L506.517 813.071Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Kurve 1"/>
+<path d="M505.056 797.376L520.759 797.376L520.759 1024L505.056 1024L505.056 797.376Z" fill="#cc9a34" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M525.995 797.048L541.698 797.048L541.698 1023.67L525.995 1023.67L525.995 797.048Z" fill="#cc9a34" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+</g>
+</svg>

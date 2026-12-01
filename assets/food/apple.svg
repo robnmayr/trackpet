@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Ebene-1" vectornator:layerName="Ebene 1"/>
+<g id="Ebene-4" vectornator:layerName="Ebene 4">
+<path d="M425.92 217.38C425.92 156.009 485.35 106.257 498.89 106.257C512.43 106.257 571.861 156.009 571.861 217.38C571.861 278.751 539.191 328.502 498.89 328.502C458.59 328.502 425.92 278.751 425.92 217.38Z" fill="#3fcf77" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M685.734 163.754C667.722 145.742 638.516 145.742 620.504 163.754C620.352 163.906 620.255 164.087 620.106 164.241L434.27 349.989L499.456 415.175L685.734 228.985C703.747 210.972 703.747 181.767 685.734 163.754Z" fill="#ca692e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Kurve 1"/>
+</g>
+<g id="Ebene-2" vectornator:layerName="Ebene 2">
+<path d="M264.135 297.896C381.087 187.515 471.443 300.584 522.932 301.182C574.422 301.779 763.884 132.768 839.871 377.82C900.805 574.33 761.531 843.849 651.207 846.12C586.832 847.445 580.919 816.093 525.692 816.093C478.524 816.093 455.167 845.571 405.534 845.669C260.081 845.956 88.4692 463.692 264.135 297.896Z" fill="#fe6b50" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M288.367 334.337C329.661 293.554 375.089 272.595 389.832 287.523C404.576 302.451 383.051 347.614 341.756 388.397C300.462 429.18 255.034 450.139 240.291 435.211C225.547 420.283 247.072 375.12 288.367 334.337Z" fill="#ffffff" fill-rule="nonzero" opacity="0.499884" stroke="none" vectornator:layerName="Oval 2"/>
+</g>
+</svg>

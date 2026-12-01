@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Ebene-1" vectornator:layerName="Ebene 1">
+<path d="M205.73 629.572L817.645 629.572L817.645 673.302L205.73 673.302L205.73 629.572Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M298.908 118.337L725.092 118.337L725.092 651.437L298.908 651.437L298.908 118.337Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+<path d="M298.908 512L725.092 512L725.092 629.572L298.908 629.572L298.908 512Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 3"/>
+</g>
+</svg>

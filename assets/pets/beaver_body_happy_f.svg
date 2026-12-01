@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 2384.24 3370.82" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<path d="M1191.75 1005.19C715.401 1005.19 329.25 1489.43 329.25 1691.59C329.25 1696.4 329.537 1701.15 329.969 1705.91L329.969 2326.53C329.969 2566.27 524.295 2760.62 764.031 2760.62L1620.19 2760.62C1859.92 2760.63 2054.28 2566.27 2054.28 2326.53L2054.28 1691.59C2054.28 1689.58 2054.17 1687.48 2054.09 1685.41C2046.49 1479.76 1663.34 1005.19 1191.75 1005.19Z" id="Fill"/>
+<path d="M1101.44 871.492C1100.09 853.601 1110.91 838.101 1124.74 838.101L1271.02 838.101C1284.77 838.101 1295.56 853.43 1294.34 871.232L1280.9 1067.32C1279.82 1083.01 1269.7 1095.04 1257.58 1095.04L1139.49 1095.04C1127.44 1095.04 1117.36 1083.16 1116.19 1067.58L1101.44 871.492Z" id="Fill_2"/>
+<path d="M1058.97 788.503C1058.97 847.67 1106.93 895.635 1166.1 895.635L1229.66 895.635C1288.83 895.635 1336.79 847.67 1336.79 788.503L1336.79 718.218C1336.79 696.034 1318.81 678.051 1296.63 678.051L1099.13 678.051C1076.95 678.051 1058.97 696.034 1058.97 718.218L1058.97 788.503Z" id="Fill_3"/>
+</defs>
+<g id="Ebene-6" vectornator:layerName="Ebene 6">
+<path d="M87.6483 2868.18C87.6483 2808.78 582.671 2760.61 1193.31 2760.61C1803.95 2760.61 2298.97 2808.78 2298.97 2868.18C2298.97 2927.59 1803.95 2975.75 1193.31 2975.75C582.671 2975.75 87.6483 2927.59 87.6483 2868.18Z" fill="#000000" fill-rule="nonzero" opacity="0.195693" stroke="none" vectornator:layerName="Oval 1"/>
+</g>
+<g id="Ebene-5" vectornator:layerName="Ebene 5">
+<path d="M324.452 2794.94C324.452 2715.77 495.71 2651.58 706.968 2651.58C918.225 2651.58 1089.48 2715.77 1089.48 2794.94C1089.48 2874.12 918.225 2869.6 706.968 2869.6C495.71 2869.6 324.452 2874.12 324.452 2794.94Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M1297.14 2794.94C1297.14 2715.77 1468.4 2651.58 1679.66 2651.58C1890.91 2651.58 2062.17 2715.77 2062.17 2794.94C2062.17 2874.12 1890.91 2869.6 1679.66 2869.6C1468.4 2869.6 1297.14 2874.12 1297.14 2794.94Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+</g>
+<g id="Ebene-11" vectornator:layerName="Ebene 11">
+<path d="M309.866 772.824C149.839 837.063 56.3997 980.975 97.2018 1097.41C98.0287 1099.77 98.7927 1102.14 99.7305 1104.47L317.184 1646.18L908.442 1408.83L690.989 867.129C690.051 864.793 688.966 862.555 687.932 860.278C636.902 747.948 469.893 708.586 309.866 772.824Z" fill="#623d27" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Kurve 1"/>
+</g>
+<g id="arme" vectornator:layerName="arme">
+<path d="M130.486 1786.46C205.49 1569.18 353.134 1423.03 460.259 1460C567.384 1496.98 593.423 1703.1 518.419 1920.38C443.415 2137.65 295.771 2283.81 188.646 2246.83C81.5208 2209.85 55.4817 2003.74 130.486 1786.46Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M2256.14 1786.46C2181.13 1569.18 2033.49 1423.03 1926.36 1460C1819.24 1496.98 1793.2 1703.1 1868.2 1920.38C1943.21 2137.65 2090.85 2283.81 2197.98 2246.83C2305.1 2209.85 2331.14 2003.74 2256.14 1786.46Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+</g>
+<g id="Ebene-3" vectornator:layerName="Ebene 3" visibility="hidden">
+<path d="M136.916 1353.23C211.92 1570.51 359.565 1716.67 466.69 1679.69C573.815 1642.71 599.854 1436.59 524.85 1219.31C449.846 1002.04 302.201 855.879 195.077 892.858C87.9516 929.838 61.9125 1135.95 136.916 1353.23Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M2262.57 1353.23C2187.56 1570.51 2039.92 1716.67 1932.79 1679.69C1825.67 1642.71 1799.63 1436.59 1874.63 1219.31C1949.64 1002.04 2097.28 855.879 2204.41 892.858C2311.53 929.838 2337.57 1135.95 2262.57 1353.23Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+</g>
+<g id="Ebene-10" vectornator:layerName="Ebene 10">
+<use fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" xlink:href="#Fill"/>
+<clipPath clip-rule="nonzero" id="ClipPath">
+<use xlink:href="#Fill"/>
+</clipPath>
+<g clip-path="url(#ClipPath)">
+<path d="M1191.76 1151.73C781.733 1151.73 449.332 1568.53 449.332 1742.55C449.332 1842.71 449.585 2190.41 622.971 2388.02C750.819 2533.73 1023.86 2555.11 1197.88 2555.11C1387.47 2555.11 1630.74 2555.43 1760.54 2391.43C1911.46 2200.76 1934.18 1836.1 1934.18 1742.55C1934.18 1568.53 1601.78 1151.73 1191.76 1151.73Z" fill="#ffffff" fill-rule="nonzero" opacity="0.402601" stroke="none" vectornator:layerName="Kurve 1"/>
+<path d="M935.57 515.955C845.506 515.955 769.146 582.167 756.397 671.323L713.48 971.443C661.457 996.663 625.276 1051.87 625.276 1116.05C625.276 1204.01 693.12 1275.32 776.793 1275.32C797.12 1275.32 816.468 1271.05 834.18 1263.41C855.375 1271.02 878.185 1275.32 902.185 1275.32L1498.18 1275.32C1519.73 1275.32 1540.29 1271.77 1559.61 1265.59C1575.77 1271.77 1593.13 1275.32 1611.32 1275.32C1694.99 1275.32 1762.84 1204.01 1762.84 1116.05C1762.84 1056.96 1732.18 1005.5 1686.73 978.011L1637.49 668.508C1623.51 580.633 1547.7 515.955 1458.72 515.955L935.57 515.955Z" fill="#000000" fill-rule="nonzero" opacity="0.220476" stroke="none" vectornator:layerName="Kurve 2"/>
+</g>
+</g>
+<g id="Ebene-12" vectornator:layerName="Ebene 12">
+<path d="M774.474 434.713C774.474 366.956 825.477 312.028 888.393 312.028C951.309 312.028 1002.31 366.956 1002.31 434.713C1002.31 502.47 951.309 557.398 888.393 557.398C825.477 557.398 774.474 502.47 774.474 434.713Z" fill="#cb8731" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M1381.2 434.713C1381.2 366.956 1432.21 312.028 1495.12 312.028C1558.04 312.028 1609.04 366.956 1609.04 434.713C1609.04 502.47 1558.04 557.398 1495.12 557.398C1432.21 557.398 1381.2 502.47 1381.2 434.713Z" fill="#cb8731" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+</g>
+<g id="Ebene-9" vectornator:layerName="Ebene 9">
+<path d="M754.118 590.088C766.867 500.932 843.228 434.713 933.291 434.713L1456.43 434.713C1545.41 434.713 1621.19 499.391 1635.18 587.267L1694.67 961.127C1714.12 1083.39 1619.66 1194.07 1495.86 1194.07L899.897 1194.07C777.378 1194.07 683.269 1085.55 700.612 964.266L754.118 590.088Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M1194.76 269.336C1185.61 269.336 1176.79 270.709 1168.39 273.061C1193.6 281.917 1211.71 305.873 1211.71 334.112C1211.71 369.873 1182.7 398.861 1146.94 398.861C1127.02 398.861 1109.24 389.848 1097.36 375.708C1101.69 425.734 1143.61 465.021 1194.76 465.021C1248.79 465.021 1292.62 421.223 1292.62 367.191C1292.62 313.16 1248.79 269.336 1194.76 269.336Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Kurve 1"/>
+<path d="M622.971 1034.8C622.971 946.84 690.801 875.532 774.474 875.532C858.147 875.532 925.977 946.84 925.977 1034.8C925.977 1122.77 858.147 1194.07 774.474 1194.07C690.801 1194.07 622.971 1122.77 622.971 1034.8Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M1457.54 1034.8C1457.54 946.84 1525.37 875.532 1609.04 875.532C1692.71 875.532 1760.54 946.84 1760.54 1034.8C1760.54 1122.77 1692.71 1194.07 1609.04 1194.07C1525.37 1194.07 1457.54 1122.77 1457.54 1034.8Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+</g>
+<g id="Ebene-13" vectornator:layerName="Ebene 13">
+<use fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1" xlink:href="#Fill_2"/>
+<clipPath clip-rule="nonzero" id="ClipPath_2">
+<use xlink:href="#Fill_2"/>
+</clipPath>
+<g clip-path="url(#ClipPath_2)">
+<path d="M1197.88 838.101L1294.44 838.101L1294.44 1095.04L1197.88 1095.04L1197.88 838.101Z" fill="#dadada" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+</g>
+</g>
+<g id="Ebene-4" vectornator:layerName="Ebene 4">
+<path d="M1592.89 725.833C1598.43 729.076 1595.53 772.168 1595.53 772.168L1573.36 759.198C1573.36 759.198 1587.35 722.591 1592.89 725.833Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M1621.27 748.571C1626 752.91 1614.07 794.418 1614.07 794.418L1595.14 777.061C1595.14 777.061 1616.54 744.231 1621.27 748.571Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+<path d="M792.627 725.692C787.086 728.934 789.988 772.027 789.988 772.027L812.152 759.056C812.152 759.056 798.168 722.449 792.627 725.692Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 5"/>
+<path d="M764.243 748.429C759.512 752.769 771.447 794.277 771.447 794.277L790.373 776.919C790.373 776.919 768.975 744.09 764.243 748.429Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 6"/>
+</g>
+<g id="Ebene-2" vectornator:layerName="Ebene 2">
+<path d="M774.474 791.442C774.474 791.442 836.374 741.968 898.274 741.968C960.174 741.968 1022.07 791.442 1022.07 791.442" fill="none" opacity="1" stroke="#41281a" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" vectornator:layerName="Linie 1"/>
+<path d="M1361.44 791.442C1361.44 791.442 1423.34 741.968 1485.24 741.968C1547.14 741.968 1609.04 791.442 1609.04 791.442" fill="none" opacity="1" stroke="#41281a" stroke-linecap="round" stroke-linejoin="round" stroke-width="20" vectornator:layerName="Linie 2"/>
+</g>
+<g id="Ebene-1" vectornator:layerName="Ebene 1" visibility="hidden">
+<path d="M774.474 786.708C774.474 683.016 829.901 598.957 898.274 598.957C966.647 598.957 1022.07 683.016 1022.07 786.708C1022.07 890.399 966.647 974.458 898.274 974.458C829.901 974.458 774.474 890.399 774.474 786.708Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M794.596 786.708C794.596 699.869 841.014 629.473 898.274 629.473C955.534 629.473 1001.95 699.869 1001.95 786.708C1001.95 873.546 955.534 943.943 898.274 943.943C841.014 943.943 794.596 873.546 794.596 786.708Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+<path d="M832.55 709.57C832.55 692.162 841.855 678.051 853.333 678.051C864.811 678.051 874.116 692.162 874.116 709.57C874.116 726.977 864.811 741.089 853.333 741.089C841.855 741.089 832.55 726.977 832.55 709.57Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 3"/>
+<path d="M1361.44 786.708C1361.44 683.016 1416.87 598.957 1485.24 598.957C1553.61 598.957 1609.04 683.016 1609.04 786.708C1609.04 890.399 1553.61 974.458 1485.24 974.458C1416.87 974.458 1361.44 890.399 1361.44 786.708Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 4"/>
+<path d="M1381.56 786.708C1381.56 699.869 1427.98 629.473 1485.24 629.473C1542.5 629.473 1588.92 699.869 1588.92 786.708C1588.92 873.546 1542.5 943.943 1485.24 943.943C1427.98 943.943 1381.56 873.546 1381.56 786.708Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 5"/>
+<path d="M1419.52 709.57C1419.52 692.162 1428.82 678.051 1440.3 678.051C1451.78 678.051 1461.08 692.162 1461.08 709.57C1461.08 726.977 1451.78 741.089 1440.3 741.089C1428.82 741.089 1419.52 726.977 1419.52 709.57Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 6"/>
+</g>
+<g id="Ebene-14" vectornator:layerName="Ebene 14">
+<path d="M1058.97 722.795C1058.97 684.882 1121.16 654.148 1197.88 654.148C1274.6 654.148 1336.79 684.882 1336.79 722.795C1336.79 760.708 1274.6 791.442 1197.88 791.442C1121.16 791.442 1058.97 760.708 1058.97 722.795Z" fill="#cb8731" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<use fill="#623d27" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1" xlink:href="#Fill_3"/>
+<clipPath clip-rule="nonzero" id="ClipPath_3">
+<use xlink:href="#Fill_3"/>
+</clipPath>
+<g clip-path="url(#ClipPath_3)">
+<path d="M1079.7 819.365C1094.3 804.766 1114.72 801.513 1125.3 812.099C1135.89 822.685 1132.64 843.102 1118.04 857.701C1103.44 872.3 1083.02 875.553 1072.44 864.967C1061.85 854.381 1065.1 833.964 1079.7 819.365Z" fill="#41281a" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+<path d="M1316.06 818.502C1301.46 803.903 1281.04 800.649 1270.46 811.235C1259.87 821.821 1263.12 842.238 1277.72 856.837C1292.32 871.436 1312.74 874.689 1323.32 864.103C1333.91 853.517 1330.66 833.101 1316.06 818.502Z" fill="#41281a" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 3"/>
+</g>
+</g>
+</svg>

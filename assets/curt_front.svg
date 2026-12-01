@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 2384.24 3370.82" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<path d="M1191.48 2284.49L1887.89 2630.4L1614.91 3370.82L755.89 3370.82L495.068 2630.4L1191.48 2284.49Z" id="Fill"/>
+<path d="M997.081 2009.8L997.081 2391.33C997.081 2515.25 1081.39 2615.71 1185.39 2615.71C1289.39 2615.71 1373.71 2515.25 1373.71 2391.33L1373.71 2009.8L997.081 2009.8Z" id="Fill_2"/>
+<path d="M857.438 1763.89C857.438 1705.34 1004.27 1706.97 1185.4 1706.97C1366.53 1706.97 1513.36 1704.34 1513.36 1762.89C1513.36 1821.44 1366.53 1918.99 1185.4 1918.99C1004.27 1918.99 857.438 1822.44 857.438 1763.89Z" id="Fill_3"/>
+</defs>
+<g id="Ebene-1" vectornator:layerName="Ebene 1"/>
+<clipPath id="ArtboardFrame">
+<rect height="3370.82" width="2384.24" x="0" y="0"/>
+</clipPath>
+<g clip-path="url(#ArtboardFrame)" id="arme" vectornator:layerName="arme">
+<path d="M2004.41 2782.17C1970.4 2685.05 1887.89 2629.25 1887.89 2629.25L1582.86 2833.88L1614.91 3659.63L2105.32 3604.68C2105.32 3604.68 2038.41 2879.28 2004.41 2782.17Z" fill="#a1a1a1" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+<path d="M379.444 2782.17C413.449 2685.05 495.961 2629.25 495.961 2629.25L800.991 2833.88L768.94 3659.63L278.53 3604.68C278.53 3604.68 345.439 2879.28 379.444 2782.17Z" fill="#a1a1a1" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 3"/>
+</g>
+<g id="körper" vectornator:layerName="körper">
+<use fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Polygon 1" xlink:href="#Fill"/>
+<clipPath clip-rule="nonzero" id="ClipPath">
+<use xlink:href="#Fill"/>
+</clipPath>
+<g clip-path="url(#ClipPath)">
+<path d="M901.147 2485.51C901.147 2484.21 901.124 2428.12 901.147 2426.83C903.539 2289.57 1032.3 2233.72 1190.75 2233.72C1350.69 2233.72 1480.34 2291.42 1480.34 2430.48L1480.34 2485.51C1480.34 2624.57 1350.69 2737.3 1190.75 2737.3C1030.8 2737.3 901.147 2624.57 901.147 2485.51Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+</g>
+</g>
+<g id="hals" vectornator:layerName="hals">
+<use fill="#a1a1a1" fill-rule="nonzero" opacity="1" stroke="none" xlink:href="#Fill_2"/>
+<clipPath clip-rule="nonzero" id="ClipPath_2">
+<use xlink:href="#Fill_2"/>
+</clipPath>
+<g clip-path="url(#ClipPath_2)">
+<path d="M991.496 1891.1L1499.67 2007.6L1447.83 2233.72L939.658 2117.23L991.496 1891.1Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+</g>
+</g>
+<g id="ohren" vectornator:layerName="ohren">
+<path d="M1664.38 1351.25C1742.93 1212.45 1887.05 1145.44 1986.3 1201.6C2085.55 1257.76 2102.34 1415.81 2023.8 1554.62C1945.26 1693.43 1801.13 1760.43 1701.88 1704.27C1602.63 1648.11 1585.84 1490.06 1664.38 1351.25Z" fill="#a1a1a1" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M347.002 1554.62C425.544 1693.43 569.673 1760.43 668.923 1704.27C768.172 1648.11 784.959 1490.06 706.418 1351.25C627.876 1212.45 483.747 1145.44 384.498 1201.6C285.248 1257.76 268.461 1415.81 347.002 1554.62Z" fill="#a1a1a1" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+</g>
+<g id="kopf" vectornator:layerName="kopf">
+<path d="M735.906 582.879C678.357 582.879 631.719 629.549 631.719 687.098L631.719 1292.32C631.719 1296.64 632.051 1300.88 632.562 1305.07C632.017 1318.88 631.719 1332.78 631.719 1346.79C631.719 1768.66 882.264 2110.66 1191.31 2110.66C1500.36 2110.66 1750.87 1768.66 1750.87 1346.79C1750.87 1332.78 1750.58 1318.88 1750.03 1305.07C1750.54 1300.88 1750.87 1296.64 1750.87 1292.32L1750.87 687.098C1750.87 629.549 1704.24 582.879 1646.69 582.879L1191.31 582.879L735.906 582.879Z" fill="#bcbcbc" fill-rule="nonzero" opacity="1" stroke="none"/>
+<path d="M717.783 1339.65C717.783 1219.71 780.309 1122.48 857.438 1122.48C934.567 1122.48 997.093 1219.71 997.093 1339.65C997.093 1459.59 934.567 1556.82 857.438 1556.82C780.309 1556.82 717.783 1459.59 717.783 1339.65Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M755.89 1339.65C755.89 1252.44 801.355 1181.74 857.438 1181.74C913.521 1181.74 958.986 1252.44 958.986 1339.65C958.986 1426.86 913.521 1497.56 857.438 1497.56C801.355 1497.56 755.89 1426.86 755.89 1339.65Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 3"/>
+<path d="M1373.71 1339.65C1373.71 1219.71 1436.23 1122.48 1513.36 1122.48C1590.49 1122.48 1653.02 1219.71 1653.02 1339.65C1653.02 1459.59 1590.49 1556.82 1513.36 1556.82C1436.23 1556.82 1373.71 1459.59 1373.71 1339.65Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+<path d="M1411.82 1339.65C1411.82 1252.44 1457.28 1181.74 1513.36 1181.74C1569.45 1181.74 1614.91 1252.44 1614.91 1339.65C1614.91 1426.86 1569.45 1497.56 1513.36 1497.56C1457.28 1497.56 1411.82 1426.86 1411.82 1339.65Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 4"/>
+</g>
+<g id="mund" vectornator:layerName="mund">
+<use fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1" xlink:href="#Fill_3"/>
+<clipPath clip-rule="nonzero" id="ClipPath_3">
+<use xlink:href="#Fill_3"/>
+</clipPath>
+<g clip-path="url(#ClipPath_3)">
+<path d="M843.307 1682.8L958.986 1682.8L958.986 1896.05L843.307 1896.05L843.307 1682.8Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M1411.82 1681.52L1548.87 1681.52L1548.87 1896.05L1411.82 1896.05L1411.82 1681.52Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+<path d="M1185.39 1681.52L1185.4 2009.79" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 1"/>
+<path d="M1309.64 1682.8L1316.79 2009.79" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 2"/>
+<path d="M1065.22 1681.52L1066.16 2025.22" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 3"/>
+</g>
+</g>
+<g id="nase" vectornator:layerName="nase">
+<path d="M1095.62 939.769L1276.51 935.613L1360.23 1602.81L1022.73 1601.3L1095.62 939.769Z" fill="#a1a1a1" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+</g>
+<g id="Haare" vectornator:layerName="Haare">
+<path d="M1191.3 98.1434C1138.2 98.1434 1092.06 171.466 1068.64 279.206C1043.2 198.771 1003.6 146.831 958.987 146.831C908.685 146.831 864.746 212.809 840.331 311.331C816.905 267.1 787.695 240.518 755.894 240.518C679.101 240.518 616.831 393.81 616.831 582.893C616.831 771.977 679.101 925.237 755.894 925.237C806.2 925.237 850.106 859.242 874.519 760.706C897.948 804.96 927.177 831.55 958.987 831.55C1000.48 831.55 1037.6 786.55 1063.08 715.581C1084.14 838.754 1133.62 925.237 1191.3 925.237C1245.73 925.237 1292.72 848.068 1315.55 735.893C1340.54 795.015 1374.41 831.55 1411.8 831.55C1442.82 831.55 1471.39 806.233 1494.52 763.956C1518.54 866.448 1563.41 935.612 1614.92 935.612C1691.72 935.612 1753.96 782.321 1753.96 593.237C1753.96 404.153 1691.72 250.893 1614.92 250.893C1583.91 250.893 1555.36 276.195 1532.24 318.456C1508.21 215.964 1463.31 146.831 1411.8 146.831C1371.03 146.831 1334.48 190.294 1309.05 259.112C1284.47 162.547 1241 98.1434 1191.3 98.1434Z" fill="#797979" fill-rule="nonzero" opacity="1" stroke="none"/>
+</g>
+<g id="stirnband" vectornator:layerName="stirnband">
+<path d="M579.92 753.072C579.92 725.04 602.96 702.315 631.383 702.315L1751.58 702.315C1780 702.315 1803.04 725.04 1803.04 753.072L1803.04 910.039C1803.04 938.072 1780 960.797 1751.58 960.797L631.383 960.797C602.96 960.797 579.92 938.072 579.92 910.039L579.92 753.072Z" fill="#ffab40" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+</g>
+<g id="brauen" vectornator:layerName="brauen">
+<path d="M693.099 936.006C693.119 916.626 708.845 900.931 728.225 900.95L986.77 901.207C1006.15 901.227 1021.85 916.953 1021.83 936.333L1021.78 985.587C1021.76 1004.97 1006.03 1020.66 986.651 1020.64L728.106 1020.39C708.726 1020.37 693.031 1004.64 693.05 985.26L693.099 936.006Z" fill="#797979" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M1677.84 936.46C1677.93 917.08 1662.29 901.297 1642.91 901.208L1384.37 900.019C1364.99 899.929 1349.2 915.568 1349.11 934.948L1348.89 984.201C1348.8 1003.58 1364.44 1019.36 1383.82 1019.45L1642.36 1020.64C1661.74 1020.73 1677.52 1005.09 1677.61 985.714L1677.84 936.46Z" fill="#797979" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+</g>
+</svg>

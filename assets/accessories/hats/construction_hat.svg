@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Ebene-2" vectornator:layerName="Ebene 2">
+<path d="M512 343.531C356.031 343.531 229.541 469.794 229.219 625.688C229.218 625.887 229.219 626.082 229.219 626.281C229.219 642.311 230.625 658.011 233.188 673.312L790.812 673.312C793.375 658.011 794.781 642.311 794.781 626.281C794.781 626.124 794.781 625.97 794.781 625.812C794.527 469.862 668.011 343.531 512 343.531Z" fill="#cc9a34" fill-rule="nonzero" opacity="1" stroke="none"/>
+</g>
+<g id="Ebene-1" vectornator:layerName="Ebene 1">
+<path d="M205.73 629.572L512 579.285L817.645 629.572L817.645 673.302L205.73 673.302L205.73 629.572Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+</g>
+<g id="Ebene-3" vectornator:layerName="Ebene 3">
+<path d="M452.596 355.343C452.596 340.12 464.937 327.779 480.16 327.779L543.215 327.779C558.438 327.779 570.779 340.12 570.779 355.343L570.779 442.91C570.779 472.573 546.733 496.619 517.07 496.619L506.305 496.619C476.642 496.619 452.596 472.573 452.596 442.91L452.596 355.343Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M452.596 324.361C452.596 309.138 464.937 296.797 480.16 296.797L543.215 296.797C558.438 296.797 570.779 309.138 570.779 324.361L570.779 411.928C570.779 441.591 546.733 465.637 517.07 465.637L506.305 465.637C476.642 465.637 452.596 441.591 452.596 411.928L452.596 324.361Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+<path d="M452.596 355.343C452.596 340.12 464.937 327.779 480.16 327.779L543.215 327.779C558.438 327.779 570.779 340.12 570.779 355.343L570.779 442.91C570.779 472.573 546.733 496.619 517.07 496.619L506.305 496.619C476.642 496.619 452.596 472.573 452.596 442.91L452.596 355.343Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 3"/>
+<path d="M452.596 324.361C452.596 309.138 464.937 296.797 480.16 296.797L543.215 296.797C558.438 296.797 570.779 309.138 570.779 324.361L570.779 411.928C570.779 441.591 546.733 465.637 517.07 465.637L506.305 465.637C476.642 465.637 452.596 441.591 452.596 411.928L452.596 324.361Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 4"/>
+<path d="M631.435 399.927C631.435 388.236 640.912 378.759 652.603 378.759L701.027 378.759C712.718 378.759 722.196 388.236 722.196 399.927L722.196 467.175C722.196 489.955 703.729 508.422 680.949 508.422L672.682 508.422C649.902 508.422 631.435 489.955 631.435 467.175L631.435 399.927Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 5"/>
+<path d="M301.172 399.927C301.172 388.236 310.649 378.759 322.34 378.759L370.764 378.759C382.455 378.759 391.933 388.236 391.933 399.927L391.933 467.175C391.933 489.955 373.466 508.422 350.686 508.422L342.419 508.422C319.639 508.422 301.172 489.955 301.172 467.175L301.172 399.927Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 6"/>
+</g>
+</svg>

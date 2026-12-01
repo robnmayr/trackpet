@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<path d="M512 343.531C356.031 343.531 229.541 469.794 229.219 625.688C229.218 625.887 229.219 626.082 229.219 626.281C229.219 642.311 230.625 658.011 233.188 673.312L790.812 673.312C793.375 658.011 794.781 642.311 794.781 626.281C794.781 626.124 794.781 625.97 794.781 625.812C794.527 469.862 668.011 343.531 512 343.531Z" id="Fill"/>
+</defs>
+<g id="Ebene-2" vectornator:layerName="Ebene 2">
+<use fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" xlink:href="#Fill"/>
+<clipPath clip-rule="nonzero" id="ClipPath">
+<use xlink:href="#Fill"/>
+</clipPath>
+<g clip-path="url(#ClipPath)">
+<path d="M275.624 716.947L747.439 245.132" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 1"/>
+<path d="M392.316 755.583L864.131 283.768" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 2"/>
+<path d="M531.997 771.569L1003.81 299.754" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 3"/>
+<path d="M275.624 716.947L747.439 245.132" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 4"/>
+<path d="M122.089 708.287L593.904 236.472" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 7"/>
+<path d="M392.316 755.583L864.131 283.768" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 5"/>
+<path d="M531.997 771.569L1003.81 299.754" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 6"/>
+<path d="M798.858 764.242L327.043 292.428" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 8"/>
+<path d="M952.393 755.583L480.578 283.768" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 9"/>
+<path d="M682.166 802.879L210.351 331.064" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 10"/>
+<path d="M542.485 818.864L70.6699 347.05" fill="none" opacity="1" stroke="#daa232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="10" vectornator:layerName="Linie 11"/>
+</g>
+</g>
+<g id="Ebene-5" vectornator:layerName="Ebene 5"/>
+<g id="Ebene-4" vectornator:layerName="Ebene 4">
+<path d="M412.059 232.714C389.247 197.613 397.26 151.932 397.26 151.932C397.26 151.932 442.259 163.16 465.071 198.262C487.884 233.363 504.603 262.971 479.87 279.044C455.138 295.118 434.871 267.815 412.059 232.714Z" fill="#56703f" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 4"/>
+<path d="M612.06 232.714C634.872 197.613 626.859 151.932 626.859 151.932C626.859 151.932 581.86 163.16 559.047 198.262C536.235 233.363 519.516 262.971 544.249 279.044C568.981 295.118 589.248 267.815 612.06 232.714Z" fill="#56703f" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 5"/>
+<path d="M467.097 236.472C467.097 177.009 512 128.804 512 128.804C512 128.804 556.903 177.009 556.903 236.472C556.903 295.936 553.898 344.14 512 344.14C470.102 344.14 467.097 295.936 467.097 236.472Z" fill="#6a884e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M433.522 357.369C433.522 340.698 468.658 327.183 512 327.183C555.342 327.183 590.478 340.698 590.478 357.369C590.478 374.04 555.342 387.555 512 387.555C468.658 387.555 433.522 374.04 433.522 357.369Z" fill="#6a884e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 6"/>
+<path d="M567.924 262.231C609.971 220.184 675.808 217.85 675.808 217.85C675.808 217.85 673.473 283.687 631.426 325.734C589.379 367.781 553.169 399.742 523.542 370.116C493.916 340.489 525.877 304.278 567.924 262.231Z" fill="#6a884e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 2"/>
+<path d="M456.076 262.231C414.029 220.184 348.192 217.85 348.192 217.85C348.192 217.85 350.527 283.687 392.574 325.734C434.621 367.781 470.831 399.742 500.458 370.116C530.084 340.489 498.123 304.278 456.076 262.231Z" fill="#6a884e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 3"/>
+</g>
+<g id="Ebene-1" vectornator:layerName="Ebene 1">
+<path d="M205.574 630.583L817.489 630.583L817.489 674.312L205.574 674.312L205.574 630.583Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+</g>
+</svg>

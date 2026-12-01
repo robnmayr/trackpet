@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 1024 1024" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Ebene-1" vectornator:layerName="Ebene 1">
+<path d="M103.766 275.148L103.766 738.449L920.224 738.449L920.224 275.148L918.995 275.148C911.367 411.504 823.622 519.116 716.246 519.116C608.869 519.116 521.123 411.505 513.496 275.148L511.995 275.148C504.343 411.504 416.34 519.116 308.631 519.116C200.922 519.116 112.919 411.504 105.267 275.148L103.766 275.148Z" fill="#f2b63c" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Kurve 1"/>
+<path d="M62.2807 684.641L960.802 684.641L960.802 748.852L62.2807 748.852L62.2807 684.641Z" fill="#cc9a34" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 1"/>
+<path d="M511.995 498.76L595.562 582.326L511.995 665.893L428.428 582.326L511.995 498.76Z" fill="#d11e1e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 2"/>
+<path d="M103.753 524.536L168.931 589.714L103.753 654.891L38.5761 589.714L103.753 524.536Z" fill="#d11e1e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 3"/>
+<path d="M920.247 524.536L985.424 589.714L920.247 654.891L855.069 589.714L920.247 524.536Z" fill="#d11e1e" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Rechteck 4"/>
+</g>
+</svg>
